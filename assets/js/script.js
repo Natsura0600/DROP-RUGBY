@@ -1366,7 +1366,7 @@ function renderLayout() {
           </div>
           <div class="footer-bottom">
             <span>© ${new Date().getFullYear()} DropRugby</span>
-            <span class="footer-credit">Sitio diseñado por <a href="https://picturewebdev.vercel.app" target="_blank" rel="noopener">Picture Web Dev</a></span>
+            <span class="footer-credit">Sitio diseñado por CO SOLUCIONES</span>
           </div>
         </div>
       </footer>
